@@ -1,0 +1,229 @@
+/* RESET */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    sans-serif;
+  background: #f4f6f8;
+  color: #2c2c2c;
+  line-height: 1.6;
+}
+
+/* PAGE */
+.page {
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+/* HERO */
+.hero {
+  background: #f5f5f5;
+  border-radius: 16px;
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 1rem;
+}
+
+/* Контент хедера */
+.hero__content {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+/* Картинка */
+.hero__content img {
+  width: 72px;
+  height: 72px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+/* Заголовок */
+.hero__title {
+  margin: 0;
+  font-size: 1.6rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.hero__subtitle {
+  color: #555;
+}
+
+/* VIDEO SECTION */
+.video-section {
+  position: relative;
+  height: 280px;
+  margin: 0.5rem 0;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.video-bg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.video-section__overlay {
+  margin-top: 0.75rem;
+}
+
+.video-section__overlay h2 {
+  margin: 0;
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+.video-section__overlay p {
+  margin-top: 0.25rem;
+  color: #555;
+  font-size: 1.2rem;
+}
+
+/* CONTENT */
+.content {
+  padding: 2rem;
+}
+
+/* PARAGRAPHS */
+/* ===== Paragraphs block ===== */
+.lists__description {
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 1rem 28px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+}
+
+/* ===== Individual paragraphs ===== */
+.lists__description p {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #2f2f2f;
+  margin-bottom: 16px;
+  padding-left: 18px;
+  position: relative;
+}
+
+/* Accent line on the left */
+.lists__description p::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 6px;
+  width: 4px;
+  height: 70%;
+  background: linear-gradient(180deg, #ffb703, #fb8500);
+  border-radius: 4px;
+}
+
+/* Remove margin from last paragraph */
+.lists__description p:last-child {
+  margin-bottom: 0;
+}
+
+/* SECTION TITLE */
+.section-title {
+  font-size: 1.8rem;
+  margin-bottom: 0.8rem;
+}
+
+/* ===== Lists Section ===== */
+.lists {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.lists__title {
+  font-size: 26px;
+  margin-bottom: 0.4rem;
+}
+
+.lists__description {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 1rem;
+}
+
+/* ===== Two columns layout ===== */
+.lists__content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+/* ===== Card ===== */
+.lists__block {
+  background: #f6f6f6;
+  border-radius: 14px;
+  padding: 18px 20px;
+}
+
+.lists__block h3 {
+  margin-bottom: 12px;
+  font-size: 18px;
+}
+
+/* ===== Unordered list ===== */
+.lists__unordered,
+.lists__ordered {
+  padding-left: 18px;
+  font-size: 14px;
+}
+
+.lists__unordered > li,
+.lists__ordered > li {
+  margin-bottom: 12px;
+}
+
+/* ===== Links ===== */
+.lists__unordered a {
+  font-weight: 600;
+  color: #0066cc;
+  text-decoration: none;
+}
+
+.lists__unordered a:hover {
+  text-decoration: underline;
+}
+
+/* ===== Nested lists ===== */
+.lists__unordered ul,
+.lists__ordered ol {
+  margin-top: 6px;
+  padding-left: 18px;
+  font-size: 13px;
+  color: #444;
+}
+
+.lists__unordered ul li,
+.lists__ordered ol li {
+  margin-bottom: 4px;
+}
+
+/* ===== Ordered list numbers ===== */
+.lists__ordered {
+  counter-reset: item;
+}
+
+.lists__ordered > li {
+  list-style: decimal;
+  font-weight: 500;
+}
+
+/* ===== Responsive  ===== */
+@media (max-width: 768px) {
+  .lists__content {
+    grid-template-columns: 1fr;
+  }
+}
