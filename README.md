@@ -60,3 +60,7 @@ Ability to work without heavy UI frameworks
 Attention to spacing, typography, and visual hierarchy
 
 This project can be used as a layout demo or adapted for landing pages and content-focused websites.
+
+## 📸 Preview
+
+![Project Preview](./screenshot.png)
